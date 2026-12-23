@@ -22,7 +22,12 @@ dip, then sells the bounce, a stop, or on age.
   interval +$247.15..+$1,127.43), 49 trades, 6 distinct symbols, win
   rate 0.538, max drawdown 0.0414, sharpe 0.109; at 2x fees +$628.73.
   Buy-and-hold on the same window: -$868.32. Margin over buy-and-hold:
-  **+$1,570.03**. L1 regrade reproduced byte for byte.
+  **+$1,570.03**. L1 regrade reproduced byte for byte
+  (action_log_sha256
+  308baac19694522d20c62a2c5d3a8dd997eec3ccd22abf9029d87526613cccb5;
+  result_sha256 8bb916addfff49359fbf473a590bc8d76ced6a83cda0ab4f52f6bb7b97b08a38
+  — the kit warns this sha won't equal the server's because this machine
+  runs Node 24.22.1 vs the server's Node 26.13.1 — expected, not a failure).
 - Three fresh 72-bar sub-windows (offline replay of the grader's fill
   model): +$838.70 / 21 trades (margin +$1,523.92), +$58.11 / 17 trades
   (margin +$74.42), +$42.74 / 31 trades (margin +$353.58). The bot beats
